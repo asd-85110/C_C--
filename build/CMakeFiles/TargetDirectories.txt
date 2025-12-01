@@ -1,0 +1,4 @@
+D:/C_C++/build/CMakeFiles/JDKSHELL32.dir
+D:/C_C++/build/CMakeFiles/JDKSHELL64.dir
+D:/C_C++/build/CMakeFiles/edit_cache.dir
+D:/C_C++/build/CMakeFiles/rebuild_cache.dir

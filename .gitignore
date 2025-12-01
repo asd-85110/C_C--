@@ -1,5 +1,4 @@
-.vscode/launch.json
-Console/gdbg/boot.cpp
 .vscode/tasks.json
 .vscode/settings.json
-Console/gdbg/icon.ico
+.vscode/launch.json
+.vscode/Cpp.code-snippets
